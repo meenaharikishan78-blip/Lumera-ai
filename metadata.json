@@ -1,0 +1,6 @@
+{
+  "name": "Lumera AI",
+  "description": "All-in-one multimodal super AI Android app with Omni Chat, Deep Think, Live Research, Pro Image Studio, Video Storyboard Studio, Live Code Canvas, and Voice Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
